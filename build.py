@@ -15,7 +15,17 @@ URLS = [
     "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/refs/heads/master/RAW/Marketing",
     "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/refs/heads/master/RAW/Tracking",
     "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/refs/heads/master/RAW/Wild_Ads",
-    
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.tiktok-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.amazon-onlydomains.txt,'
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.apple-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.huawei-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.winoffice-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.samsung-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.lgwebos-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.roku-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.vivo-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.oppo-realme-onlydomains.txt',
+'https://hagezi-mirror.dnsbunker.org/wildcard/native.xiaomi-onlydomains.txt',
     
     
     
